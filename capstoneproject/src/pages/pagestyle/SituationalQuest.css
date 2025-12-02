@@ -1,0 +1,30 @@
+.QuestionBox {
+  background: #f5f5f5;
+  border-radius: 15px;
+  padding: 20px;
+  width: 1000px;
+  margin: 20px auto;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.QuestionBox h2 {
+  margin-bottom: 10px;
+}
+
+.options label {
+  display: block;
+  margin: 8px 0;
+}
+
+.Resultbox{
+  background: #f5f5f5;
+  border-radius: 15px;
+  padding: 20px;
+  width: 1000px;
+  margin: 20px auto;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.Resultbox h1, h2{
+  text-align: center;
+}
